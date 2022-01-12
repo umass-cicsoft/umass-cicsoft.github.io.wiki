@@ -1,6 +1,7 @@
 ## Agenda & Minutes (6th January 2022)
 - By popular mandate, the website will follow a single page layout (using internal links in the `href`)
 - We need to look at other CICS organizations' websites (e.g. BUILD UMass, HackUMass, etc.) for inspiration and reference
+- There are currently two logos on landing, which can be modified such that the larger (home section logo) one is displayed only, but when there is scrolling such that it goes out of the viewport, then the navbar logo starts displaying 
 - Consider floating elements for social media icons (on the left-hand side) as an overlay
 - `Home` section
   - Similar to the current Figma template with minor changes as documented above
